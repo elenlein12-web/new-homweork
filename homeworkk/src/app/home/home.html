@@ -1,3 +1,9 @@
-<form>
-    <input name="name" placeholder="eee">
+<form [formGroup]="form" (ngSubmit)="showValue()">
+  <h2>Sign Up</h2>
+  <input formControlName="name" placeholder="enter your name" />
+  <input formControlName="email" placeholder="enter your email" />
+  <input formControlName="password" placeholder="enter your password" type="password" />
+  <input formControlName="number" placeholder="enter your number" type="tel" />
+  <input formControlName="address" placeholder="enter your address" />
+  <button type="submit">Show Value</button>
 </form>
